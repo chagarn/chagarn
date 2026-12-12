@@ -63,6 +63,7 @@ A web-based application for managing products, warehouses, and stock movements.
 ## 📫 Contact
 
 - GitHub: [@chagarn](https://github.com/chagarn)
+- email: chanagarn2005@gmail.com
 
 ---
 
