@@ -1,4 +1,3 @@
-# chanagarn-krittayanumsin
 # Hi, I'm Chanagarn krittayanumsin
 
 ### Computer Engineering Student | Aspiring Backend Developer
