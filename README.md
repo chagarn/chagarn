@@ -1,5 +1,5 @@
 # chanagarn-krittayanumsin
-# Hi, I'm Chagarn krittayanumsin
+# Hi, I'm Chanagarn krittayanumsin
 
 ### Computer Engineering Student | Aspiring Backend Developer
 
