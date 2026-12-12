@@ -1,71 +1,65 @@
-# Hi, I'm Chanagarn krittayanumsin
+# Hi, I'm Chanagarn krittayanumsin 👋
 
 ### Computer Engineering Student | Aspiring Backend Developer
 
-I'm a Computer Engineering student interested in Backend Development and Database Systems.
-
-I enjoy building practical applications, designing databases, and learning how to develop reliable and maintainable software.
+Building practical applications and learning to create reliable backend systems.
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- Computer Engineering Student
-- Interested in Backend Development & Database Systems
-- Currently learning Node.js, Express.js, and PostgreSQL
-- Building an Inventory & Warehouse Management System
-- Looking for a Backend Developer Internship
-
----
-
-### 🛠️ Tech Stack
-
-**Languages**
-
-JavaScript  · C++  · SQL
-
-**Backend**
-
-Node.js · Express.js · REST API
-
-**Database**
-
-PostgreSQL · Oracle
-
-**Frontend**
-
-React · HTML · CSS
-
-**Tools**
-
-Git · GitHub · Postman · VS Code
+- 🎓 Computer Engineering Student
+- 💻 Interested in Backend Development & Database Systems
+- 🌱 Currently learning Node.js, Express.js, and PostgreSQL
+- 🔨 Working on Inventory & Warehouse Management System
+- 🎯 Looking for a Backend Developer Internship
 
 ---
 
-### 🚀 Featured Projects
+## 🛠️ Tech Stack
 
-**Inventory & Warehouse Management System**
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode\&theme=dark)" /> \</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chagarn&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=chagarn\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🔥 Contribution Streak
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=chagarn&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=chagarn\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🚀 Featured Project
+
+### Inventory & Warehouse Management System
 
 A web-based application for managing products, warehouses, and stock movements.
 
-- Backend: Node.js & Express.js
-- Database: PostgreSQL
-- Frontend: React
-- Features: Authentication, Role-based Access Control, Product Management, Inventory Management, Stock Movements
+**Tech Stack:** Node.js · Express.js · PostgreSQL · React
 
-[View Project](https://github.com/chagarn/inventory-warehouse-management)
+**Features:**
 
----
+- User Authentication
+- Role-based Access Control
+- Product Management
+- Inventory Management
+- Stock In / Stock Out
 
-### 📊 GitHub Activity
-
-Thanks for visiting my profile!
-
-I'm continuously learning and improving my software development skills.
+[View Project Repository](https://github.com/chagarn/inventory-warehouse-management)
 
 ---
 
-### 📫 Contact
+## 📫 Contact
 
 - GitHub: [@chagarn](https://github.com/chagarn)
-- Email: chanagarn2005@gmail.com
+
+---
+
+\<p align="center">
+&#x20; \<i>Always learning. Always building. Always improving.\</i>
+\</p>
