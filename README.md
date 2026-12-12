@@ -19,7 +19,7 @@ Building practical applications and learning to create reliable backend systems.
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode&theme=dark,Docker,clickup,cplus" />
 </p>
 
 ---
