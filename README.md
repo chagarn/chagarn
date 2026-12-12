@@ -1,4 +1,4 @@
-# Hi, I'm Chanagarn krittayanumsin 👋
+# Hi, I'm Chanagarn Krittayanumsin 👋
 
 ### Computer Engineering Student | Aspiring Backend Developer
 
@@ -18,19 +18,26 @@ Building practical applications and learning to create reliable backend systems.
 
 ## 🛠️ Tech Stack
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode\&theme=dark)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,react,html,css,git,github,vscode&theme=dark" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chagarn&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=chagarn\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chagarn&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=chagarn&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=chagarn\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chagarn&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
@@ -43,7 +50,6 @@ A web-based application for managing products, warehouses, and stock movements.
 **Tech Stack:** Node.js · Express.js · PostgreSQL · React
 
 **Features:**
-
 - User Authentication
 - Role-based Access Control
 - Product Management
@@ -60,6 +66,6 @@ A web-based application for managing products, warehouses, and stock movements.
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building. Always improving.\</i>
-\</p>
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
