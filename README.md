@@ -8,11 +8,11 @@ Developing backend applications and relational database solutions, with experien
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Engineering Student
+- 🎓 Computer and Artificial Intelligence Student
 - 💻 Interested in Backend Development & Database Systems
-- 🌱 Currently learning Node.js, Express.js, and PostgreSQL
-- 🔨 Building web applications focused on backend and database development
-- 🎯 Looking for a Backend Developer Internship
+- 🌱 Learning Node.js, Express.js, and PostgreSQL
+- 🔨 Building backend-focused web applications and RESTful APIs
+- 🎯 Seeking a Backend Developer Internship
 
 ---
 
