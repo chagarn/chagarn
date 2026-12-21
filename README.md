@@ -96,6 +96,6 @@ A web-based application for managing products, warehouses, and stock movements.
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building. Always improving.\</i>
-\</p>
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
