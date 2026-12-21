@@ -41,22 +41,63 @@ Building practical applications and learning to create reliable backend systems.
 
 ---
 
-## 🚀 Featured Project
+🚀 Featured Projects
 
-### Inventory & Warehouse Management System
+1. Online Booking & Reservation System
+
+A full-stack room booking application that allows customers to search for room availability, create reservations, and make simulated payments. Administrators can manage rooms, bookings, users, and dashboard statistics.
+
+Tech Stack: Node.js · Express.js · PostgreSQL · React · JWT
+
+Key Features:
+
+User Registration and Authentication
+
+Role-Based Access Control
+
+Room Availability Search
+
+Booking Creation and Cancellation
+
+Booking Validation and Duplicate Booking Prevention
+
+Database Transactions
+
+Simulated Payment Processing
+
+Admin Dashboard and Booking Management
+
+Backend Highlights:
+
+Developed RESTful APIs using Express.js.
+
+Implemented JWT authentication and authorization.
+
+Designed relational database tables using PostgreSQL.
+
+Used database constraints and transactions to maintain data consistency.
+
+View Project Repository
+
+2. Inventory & Warehouse Management System
 
 A web-based application for managing products, warehouses, and stock movements.
 
-**Tech Stack:** Node.js · Express.js · PostgreSQL · React
+Tech Stack: Node.js · Express.js · PostgreSQL · React
 
-**Features:**
-- User Authentication
-- Role-based Access Control
-- Product Management
-- Inventory Management
-- Stock In / Stock Out
+Key Features:
 
-[View Project Repository](https://github.com/chagarn/inventory-warehouse-management)
+User Authentication
+
+Role-Based Access Control
+
+Product Management
+
+Inventory Management
+
+Stock In / Stock Out
+
+View Project Repository
 
 ---
 
