@@ -1,8 +1,8 @@
 # Hi, I'm Chanagarn Krittayanumsin 👋
 
-### Computer Engineering Student | Aspiring Backend Developer
+### Computer Engineering Student | Backend Developer Intern Candidate
 
-Building practical applications and developing reliable backend systems with a focus on database management and API development.
+Interested in Backend Development and Database Systems, with hands-on experience building RESTful APIs and web applications using Node.js, Express.js, and PostgreSQL.
 
 ---
 
