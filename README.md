@@ -18,21 +18,26 @@ Building practical applications and developing reliable backend systems with a f
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,nodejs,express,postgres,cpp,mysql,postman,git,github,docker,vscode&theme=dark](https://skillicons.dev/icons?i=js,nodejs,express,postgres,cpp,mysql,postman,git,github,docker,vscode\&theme=dark)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,cpp,mysql,postman,git,github,docker,vscode&theme=dark" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chagarn&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=chagarn\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chagarn&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chagarn&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=chagarn&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=chagarn\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chagarn&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
